@@ -1,0 +1,224 @@
+{
+  "corporate": [
+    {
+      "id": "2d28",
+      "name": "Signa Tech",
+      "refPeriod": 3,
+      "startDate": "2025-05-01",
+      "startPeriod": "2025-08-01",
+      "nextPeriod": "2025-10-01"
+    }
+  ],
+  "users": [
+    {
+      "id": "61dd",
+      "name": "admin",
+      "password": "admin",
+      "role": "superadmin",
+      "createAt": "2025-09-06",
+      "lastLogin": "2025-09-07T18:54:25.773Z",
+      "token": "eyJ1c2VyIjoiYWRtaW4iLCJleHAiOjE3NTcyNzQ4NjU3NzN9"
+    },
+    {
+      "id": "88fb",
+      "name": "faly",
+      "password": "Qwerty123*",
+      "role": "admin",
+      "createAt": "2025-09-07",
+      "lastLogin": "2025-09-07T16:49:37.023Z",
+      "token": "eyJ1c2VyIjoiZmFseSIsImV4cCI6MTc1NzI2NzM3NzAyM30="
+    }
+  ],
+  "accidents": [
+    {
+      "id": "7927",
+      "date": "2025-05-21",
+      "type": "sans arrêt",
+      "severity": "moyen",
+      "nature": "coupure",
+      "description": "Coupure - entrepôt 13"
+    },
+    {
+      "id": "8273",
+      "date": "2025-05-29",
+      "type": "avec arrêt",
+      "severity": "grave",
+      "nature": "chute",
+      "description": "Chute d'un employé"
+    },
+    {
+      "id": "3d23",
+      "date": "2025-06-10",
+      "type": "sans arrêt",
+      "severity": "faible",
+      "nature": "coupure",
+      "description": "Coupure - entrepôt 12"
+    },
+    {
+      "id": "2191",
+      "date": "2025-06-26",
+      "type": "avec arrêt",
+      "severity": "grave",
+      "nature": "autres",
+      "description": "Infection"
+    },
+    {
+      "id": "3f69",
+      "date": "2025-07-16",
+      "type": "sans arrêt",
+      "severity": "moyen",
+      "nature": "coupure",
+      "description": "Coupure d'eau – merci président"
+    },
+    {
+      "id": "bb1d",
+      "date": "2025-07-23",
+      "type": "avec arrêt",
+      "severity": "grave",
+      "nature": "chute",
+      "description": "Chute d'un employé"
+    },
+    {
+      "id": "fe97",
+      "date": "2025-08-04",
+      "type": "avec arrêt",
+      "severity": "faible",
+      "nature": "coupure",
+      "description": "Coupure d'eau 1"
+    },
+    {
+      "id": "10d7",
+      "date": "2025-08-12",
+      "type": "avec arrêt",
+      "severity": "faible",
+      "nature": "coupure",
+      "description": "Coupure d'eau 2"
+    },
+    {
+      "id": "c6cd",
+      "date": "2025-08-16",
+      "type": "avec arrêt",
+      "severity": "faible",
+      "nature": "coupure",
+      "description": "Coupure d'eau 3"
+    },
+    {
+      "id": "2a66",
+      "date": "2025-08-28",
+      "type": "sans arrêt",
+      "severity": "faible",
+      "nature": "coupure",
+      "description": "Coupure d'eau 4"
+    },
+    {
+      "id": "62e5",
+      "date": "2025-08-28",
+      "type": "avec arrêt",
+      "severity": "moyen",
+      "nature": "coupure",
+      "description": "Problème de transport"
+    },
+    {
+      "id": "f06d",
+      "date": "2025-09-03",
+      "type": "sans arrêt",
+      "severity": "moyen",
+      "nature": "brûlures",
+      "description": "Brûlures"
+    },
+    {
+      "id": "ffe2",
+      "date": "2025-08-14",
+      "type": "avec arrêt",
+      "severity": "faible",
+      "nature": "coupure",
+      "description": "Této nisy accident"
+    },
+    {
+      "id": "8140",
+      "date": "2025-09-05",
+      "type": "sans arrêt",
+      "severity": "moyen",
+      "nature": "chute",
+      "description": "La lampe est tombée"
+    },
+    {
+      "id": "4c95",
+      "date": "2025-08-25",
+      "type": "avec arrêt",
+      "severity": "faible",
+      "nature": "coupure",
+      "description": "Accident du 25/08/2025"
+    },
+    {
+      "id": "66ff",
+      "date": "2025-08-17",
+      "type": "avec arrêt",
+      "severity": "faible",
+      "nature": "coupure",
+      "description": "Accident du 17/08/2025"
+    },
+    {
+      "id": "6cf9",
+      "date": "2025-08-31",
+      "type": "avec arrêt",
+      "severity": "faible",
+      "nature": "coupure",
+      "description": "Accident du 31/08/2025"
+    },
+    {
+      "id": "1bd5",
+      "date": "2025-07-18",
+      "type": "avec arrêt",
+      "severity": "faible",
+      "nature": "coupure",
+      "description": "Accident du 18/07/2025"
+    },
+    {
+      "id": "0772",
+      "date": "2025-09-02",
+      "type": "avec arrêt",
+      "severity": "faible",
+      "nature": "coupure",
+      "description": "Accident du 02/09/2025"
+    }
+  ],
+  "campagnes": [
+    {
+      "id": "ab56",
+      "name": "Opération Soleil d'Été",
+      "startDate": "2025-06-01",
+      "endDate": "2025-06-30",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "c067",
+      "name": "Mission Zénitude",
+      "startDate": "2025-06-20",
+      "endDate": "2025-07-30",
+      "color": "#23fa25"
+    },
+    {
+      "id": "b05f",
+      "name": "Rentrée Éclatante",
+      "startDate": "2025-08-20",
+      "endDate": "2025-09-30",
+      "color": "#db00df"
+    },
+    {
+      "id": "a934",
+      "name": "Saveurs d'Automne",
+      "startDate": "2025-09-01",
+      "endDate": "2025-09-30",
+      "color": "#168b81"
+    },
+    {
+      "id": "e42d",
+      "name": "Océan bleu",
+      "startDate": "2025-07-14",
+      "endDate": "2025-11-20",
+      "color": "#2b7eed"
+    }
+  ],
+  "stats": {}
+}

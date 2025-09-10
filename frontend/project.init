@@ -1,0 +1,33 @@
+#!/bin/bash
+
+# Create src structure
+mkdir -p src/{assets,components,features/{auth,dashboard,alerts},hooks,services,context,utils}
+
+# Create base files
+touch src/App.jsx
+touch src/main.jsx
+touch src/index.css
+
+# Add placeholders
+echo "// Entry point of the app (routing, layout)" > src/App.jsx
+echo "// React + Tailwind root setup" > src/main.jsx
+echo "@tailwind base;\n@tailwind components;\n@tailwind utilities;" > src/index.css
+
+# Feature placeholders
+echo "// Authentication related components and logic" > src/features/auth/README.md
+echo "// Dashboard UI and logic" > src/features/dashboard/README.md
+echo "// Alerts & notifications handling" > src/features/alerts/README.md
+
+# Context placeholders
+echo "// Context for authentication, theme, etc." > src/context/README.md
+
+# Hooks placeholders
+echo "// Custom hooks (useAuth, useLocalStorage, useData...)" > src/hooks/README.md
+
+# Services placeholders
+echo "// Functions to interact with backend (API, WebSocket...)" > src/services/README.md
+
+# Utils placeholders
+echo "// Utility functions (formatDate, token helpers...)" > src/utils/README.md
+
+echo "✅ src/ folder structure created successfully!"

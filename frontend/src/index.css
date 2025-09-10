@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+    --primary-color: #c664a2;
+    --secondary-color: #004be0;
+    --h1-color: #3a3939;
+    --h2-color: #575555;
+    --text-color: #5e5e5e;
+    --placeholder-color: #c0c0c0;
+    font-family: "DM_Sans", sans-serif;
+    color: var(--text-color);
+}
+
+@font-face {
+    font-family: "Jost";
+    src: url("./assets/fonts/Jost/Jost-VariableFont_wght.ttf")
+        format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Rubik";
+    src: url("./assets/fonts/Rubik/Rubik-VariableFont_wght.ttf")
+        format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "DM_Sans";
+    src: url("./assets/fonts/DM_Sans/DMSans-VariableFont_opsz,wght.ttf")
+        format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+}
